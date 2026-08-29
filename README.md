@@ -1,13 +1,13 @@
-![Hey there, I'm Mohamed Ashraf. I'm a Cybersecurity & Network Engineering enthusiast.](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,100:2c5364\&height=220\&section=header\&text=Mohamed%20Ashraf\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Cybersecurity%20%7C%20Network%20Engineering%20%7C%20SOC\&descAlignY=58\&descSize=20)
+![Hey there, I'm Mohamed Ashraf. I'm a Cybersecurity & Network Engineering enthusiast.](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Mohamed%20Ashraf&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Engineering%20%7C%20SOC&descAlignY=58&descSize=20)
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github" />
+  <a href="https://github.com/MohamedAshrafMansour">
+    <img src="https://img.shields.io/github/followers/MohamedAshrafMansour?label=Followers&style=for-the-badge&logo=github" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  <a href="https://github.com/MohamedAshrafMansour?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-GitHub-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="LINKEDIN_URL_NEEDED">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -36,7 +36,7 @@ My current focus is on developing a strong foundation in **enterprise networking
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 🏢 Enterprise Network Infrastructure
 
@@ -44,16 +44,14 @@ My current focus is on developing a strong foundation in **enterprise networking
 
 Designed and implemented a three-building enterprise campus network using **Cisco Packet Tracer**.
 
-### Network Architecture
-
+**Network Architecture**
 * 3-building enterprise campus topology
 * 9 floor-based VLANs / subnets
 * 9 Access Switches
 * 6 Multilayer Switches
 * Centralized Edge Router
 
-### Technologies Implemented
-
+**Technologies Implemented**
 * 802.1Q Trunking
 * VLAN Segmentation
 * PVST
@@ -67,8 +65,25 @@ Designed and implemented a three-building enterprise campus network using **Cisc
 * Sticky MAC Port Security
 * Telnet Management
 
-🔗 **Project Documentation:**
-[Enterprise Network Infrastructure](https://github.com/YOUR_USERNAME/enterprise-network-infrastructure)
+🔗 **Project Documentation:** [Enterprise Network Infrastructure](NTI_PROJECT_REPO_LINK_NEEDED)
+
+---
+
+### 🤖 Autonomous SOAR Pipeline for Real-Time Threat Containment
+
+**Team Project (5 members) — Aug 2026**
+
+Built an autonomous Security Orchestration, Automation, and Response (SOAR) pipeline in **n8n** that ingests **Wazuh** alerts and, based on threat confidence, either autonomously contains network-based threats via firewall blocking or verifies file-based threats via **VirusTotal** for quarantine — with a human-in-the-loop callback for lower-confidence alerts.
+
+**Pipeline Highlights**
+* Wazuh alert ingestion via webhook + metadata extraction
+* IP-branch enrichment with **AbuseIPDB** threat intelligence
+* Automated firewall blocking (IPTables) for high-confidence IPs (100% abuse confidence)
+* Interactive analyst decision emails for lower-confidence IPs (Block / Dismiss / View Log)
+* Hash-branch verification with **VirusTotal**, followed by automated quarantine & deletion of confirmed malware
+* End-to-end validation using real Wazuh detection logs and generated containment/remediation reports
+
+🔗 **Project Documentation:** [Autonomous SOAR Pipeline](SOAR_PROJECT_REPO_LINK_NEEDED)
 
 ---
 
@@ -150,6 +165,8 @@ I'm currently building practical security environments involving:
 <img src="https://img.shields.io/badge/AbuseIPDB-CC0000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge"/>
 </p>
 
 ### 🐧 Systems & Tools
@@ -192,9 +209,9 @@ Security Automation / SOAR
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=MohamedAshrafMansour&show_icons=true&theme=dark&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedAshrafMansour&theme=dark&hide_border=true" />
 
 </p>
 
@@ -218,4 +235,4 @@ I'm always interested in connecting with people working in:
   <strong>Building my skills one lab at a time.</strong>
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,100:0f2027\&height=100\&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer)
