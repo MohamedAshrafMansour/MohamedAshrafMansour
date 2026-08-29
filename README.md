@@ -65,7 +65,7 @@ Designed and implemented a three-building enterprise campus network using **Cisc
 * Sticky MAC Port Security
 * Telnet Management
 
-🔗 **Project Documentation:** [Enterprise Network Infrastructure](NTI_PROJECT_REPO_LINK_NEEDED)
+🔗 **Project Documentation:** [Enterprise Network Infrastructure](https://github.com/MohamedAshrafMansour/Enterprise-Network-Infrastructure)
 
 ---
 
@@ -83,7 +83,7 @@ Built an autonomous Security Orchestration, Automation, and Response (SOAR) pipe
 * Hash-branch verification with **VirusTotal**, followed by automated quarantine & deletion of confirmed malware
 * End-to-end validation using real Wazuh detection logs and generated containment/remediation reports
 
-🔗 **Project Documentation:** [Autonomous SOAR Pipeline](SOAR_PROJECT_REPO_LINK_NEEDED)
+🔗 **Project Documentation:** [Autonomous SOAR Pipeline](https://github.com/MohamedAshrafMansour/Enterprise-SOC-SOAR-Pipeline)
 
 ---
 
