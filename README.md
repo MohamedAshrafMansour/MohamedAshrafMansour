@@ -1,8 +1,7 @@
 ![Hey there, I'm Mohamed Ashraf. I'm a Cybersecurity & Network Engineering enthusiast.](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Mohamed%20Ashraf&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Engineering%20%7C%20SOC&descAlignY=58&descSize=20)
 
 <p align="center">
-  <a href="https://github.com/MohamedAshrafMansour">
-    <img src="https://img.shields.io/github/followers/MohamedAshrafMansour?label=Followers&style=for-the-badge&logo=github" />
+
   </a>
   <a href="https://github.com/MohamedAshrafMansour?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-GitHub-181717?style=for-the-badge&logo=github" />
