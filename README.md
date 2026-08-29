@@ -204,15 +204,7 @@ Security Automation / SOAR
 
 ---
 
-## 📈 GitHub Stats
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=MohamedAshrafMansour&show_icons=true&theme=dark&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedAshrafMansour&theme=dark&hide_border=true" />
-
-</p>
 
 ---
 
